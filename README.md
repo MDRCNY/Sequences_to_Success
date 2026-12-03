@@ -1,5 +1,7 @@
 # Sequences to Success in Washington State Project Code Repository
 
+> **WERA 2026 workshop attendees:** start here 👉 [Workshop setup page](WORKSHOP.md)
+
 This GitHub repository accompanies the [**Sequences to Success in Washington State**](https://www.mdrc.org/work/projects/sequences-success-washington-state) project, a collaborative effort between MDRC and the Washington Student Achievement Council (WSAC) that mapped the school-to-work trajectories of nearly 64,000 students who graduated from Washington state high schools in 2017.  This repository provides open-source tools for studying pathways young people take after high school using state longitudinal data. It is designed to help researchers and program administrators apply sequence analysis and cluster analysis to administrative data. These methods analyze each student or participant’s full trajectory rather than focusing on outcomes at a single point in time.
 
 The repository includes three R Markdown modules that walk through the complete workflow from data preparation to pathway analysis, along with a synthetic dataset for hands-on practice. Users should work through the modules in order, as each builds on the one before it. The repository also includes a “Module 0” for users who would like to transform their own longitudinal data into a format that can be easily used in the sequence analysis. This module is optional for users who will be working through Modules 1, 2, and 3 using the synthetic data. 
@@ -41,11 +43,11 @@ The folders and files in this repository are numbered to indicate the suggested 
 # About the Synthetic Dataset
 The synthetic dataset is fully synthetic and was generated only for the purposes of teaching and demonstrating methods. It does not reflect any real state, institution, or individual. All pathway proportions, earnings figures, and employment rates are illustrative.
 
-The dataset simulates a cohort of **5,000** who graduated high school in 2016 in a fictional state. It tracks their postsecondary enrollment over **14** terms (7 academic years) and their quarterly wages and employment over **24** quarters (through 2022). 
+The dataset simulates a cohort of **5,000** students who graduated high school in spring 2017 in a fictional state. It tracks their postsecondary enrollment, quarterly wages, and employment over **28** quarters (7 years), from the summer after graduation (2017 Q3) through 2024 Q2. Outcomes such as stable employment and annual wages are measured in calendar year 2023.
 
 Students are assigned to one of **12 fictional pathway archetypes** ranging from no postsecondary enrollment to nonlinear transfer pathways, with demographic characteristics (race/ethnicity, free or reduced-price lunch status, rural/urban location, first-generation status) influencing pathway sorting and wage outcomes in realistic ways.
 
-The data files listed in the table below are included in the longitudinal_toy_data/ folder for your use.
+The data files listed in the table below are included in the synthetic_data/ folder for your use.
 
 | File | Description |
 |----------|----------|
@@ -59,7 +61,7 @@ The data files listed in the table below are included in the longitudinal_toy_da
 | employ_wide.csv    | One row per student; employment indicator pivoted to wide format    |
 | combined_seq_long.csv    | One row per student per term; combined enrollment and employment state (for example, community or technical college and work [CTC_Work], four-year institution and no work [4YR_NoWork], Work_Only, Neither)    |
 | combined_seq_wide.csv    | One row per student; combined states pivoted to wide format; this is the primary input for sequence analysis in Modules 2 and 3    |
-| analysis_flat.csv    | One row per student; demographics, high school record, credential summary, and aggregate labor market outcomes merged into a single, analysis-ready file    |
+| analysis_flat.csv    | One row per student; demographics, high school record, credential summary, and aggregate labor market outcomes merged into a single characteristics and outcomes file    |
 
 # Acknowledgements
 This project would not have been possible without the work and contributions of the following people:
