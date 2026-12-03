@@ -15,7 +15,7 @@ git clone https://github.com/[repo-url].git
 3.	Unzip the downloaded folder to a location on your computer
 
 ### Setting Up Your R Environment
-Once you have the files, open RStudio and set your working directory to the folder where you saved the repository files. The GitHub repository includes a folder called longitudinal_toy_data/ that contains all of the data files you will need. As long as you do not move or rename any of the files or folders, the code will be able to find them automatically, and you won't need to change any file paths.
+Once you have the files, unzip the folder before opening anything in it (opening a module from inside the ZIP file will not work). Then open the modules in RStudio from the code/ folder. The GitHub repository includes a folder called synthetic_data/ that contains all of the data files you will need, and each module looks for it one level up from the code/ folder (`data_dir <- "../synthetic_data"`). As long as you do not move or rename any of the files or folders, the code will be able to find them automatically, and you won't need to change any file paths.
 
 Each module lists the R packages it requires at the top. If you are missing any, you can install them by running `install.packages("package_name")` in your RStudio console.
 
