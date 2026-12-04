@@ -29,8 +29,8 @@ This is a preparatory module for researchers who are working with their own
 state longitudinal data and want to replicate or adapt the sequence analysis
 approach used in the Sequences to Success in Washington State project.
 
-**If you are using the toy dataset provided in this repository, you can skip
-this module.** The toy dataset is already structured and ready to use with
+**If you are using the toy dataset provided in this repository, running this
+module is optional.** The toy dataset is already structured and ready to use with
 Modules 1, 2, and 3.
 
 This module covers:
@@ -132,9 +132,11 @@ Sequences to Success project and the reasoning behind each one.
 
 ## 3.1 Defining the time spine
 
-**The decision:** We used calendar quarters as our unit of time, with one
-observation per student per quarter across a 6.5-year follow-up window (26
-quarters total).
+**The decision:** In the Sequences to Success Project, we used calendar 
+quarters as our unit of time, with one observation per student per quarter 
+across a 6.5-year follow-up window (26 quarters total). The toy dataset in 
+this repository uses a 7-year window (28 quarters), starting in the summer 
+after high school graduation.
 
 **Why we made this choice:** UI wage records are reported quarterly, so
 quarters are the natural unit for employment data. Aligning enrollment to
@@ -216,7 +218,7 @@ one who attends full-time without working, and the combined state reflects
 that difference. 
 
 **NOTE:** For the larger project, we explored several versions of state
-definitions, including concurrent work and enrollment. HOwever, our team
+definitions, including concurrent work and enrollment. However, our team
 was ultimately focused on postsecondary pathways, so we landed on a version
 of the states that prioritized enrollment and also captured credential 
 attainment at each quarter (e.g., "enrolled in 4-YR with Associate's degree
