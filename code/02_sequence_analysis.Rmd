@@ -507,7 +507,7 @@ n_transitions <- seqtransn(seqdata)
 data.frame(n_trans = as.numeric(n_transitions)) %>%
   ggplot(aes(x = n_trans)) +
   geom_bar(fill = "#A23B72", alpha = 0.85) +
-  scale_x_continuous(breaks = 0:10) +
+  scale_x_continuous(breaks = seq(0, 28, by = 2)) +
   labs(
     title = "Number of State Transitions per Student",
     x     = "Number of transitions",
