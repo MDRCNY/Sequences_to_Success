@@ -709,7 +709,7 @@ reflect real patterns in Washington State or any other state.
 analysis_with_pathways %>%
   group_by(pathway, pathway_labels) %>%
   summarise(frpl_rate = mean(frpl.x, na.rm = TRUE), .groups = "drop") %>%
-  mutate(pathway_label = fct_reorder(pathway_labels, frpl_rate)) %>%
+  mutate(pathway_labels = fct_reorder(pathway_labels, frpl_rate)) %>%
   ggplot(aes(x = frpl_rate, y = pathway_labels)) +
   geom_col(fill = "#E84855", alpha = 0.80) +
   geom_text(aes(label = percent(frpl_rate, accuracy = 0.1)),
@@ -762,7 +762,7 @@ analysis_with_pathways %>%
   group_by(frpl) %>%
   mutate(pct = n / sum(n)) %>%
   ungroup() %>%
-  mutate(pathway_label = fct_reorder(pathway_labels, pct)) %>%
+  mutate(pathway_labels = fct_reorder(pathway_labels, pct)) %>%
   ggplot(aes(x = pct, y = pathway_labels, fill = frpl)) +
   geom_col(position = "dodge", alpha = 0.85) +
   geom_text(aes(label = percent(pct, accuracy = 0.1)),
