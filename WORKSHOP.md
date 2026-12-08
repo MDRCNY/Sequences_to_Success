@@ -1,4 +1,4 @@
-# Mapping Student Pathways: Workshop Setup
+# Mapping Student Pathways: Workshop Guide
 
 **WERA preconference workshop · Wednesday, December 9, 2026 · 1:00 to 4:00 p.m.**
 
