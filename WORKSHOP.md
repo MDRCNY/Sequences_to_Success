@@ -70,13 +70,13 @@ Put a **green** sticky note on your laptop if it worked, or a **red** one if it 
 
 ---
 
-## Fell behind? Load a checkpoint
+## Checkpoint files (Module 3, and if you fall behind)
 
-Checkpoint files are saved copies of the analysis at key points, so you can catch up with one line instead of rerunning everything.
+Checkpoint files are saved copies of the analysis at key points, so you can catch up with one line instead of rerunning everything. Two steps in Module 3 take several minutes to run, so **everyone will load checkpoints for those steps**. We'll hand out USB drives at the second break.
 
-1. Raise your hand for a USB drive. The checkpoint files are on it (the distance matrix is too large to download quickly on conference Wi-Fi).
-2. Copy the four `.rds` files into the `synthetic_data` folder inside your workshop folder, then pass the drive along.
-3. Run the line for the point you missed:
+1. Copy the four `.rds` files from the USB drive into the `synthetic_data` folder inside your workshop folder, then pass the drive along.
+2. Run the module's `load-data` chunk first, so R knows where the data folder is.
+3. Run the line for the step you need:
 
 ```r
 seqdata  <- readRDS(file.path(data_dir, "seqdata.rds"))   # the sequence object
