@@ -112,6 +112,6 @@ You're welcome to run each step on your own data while we demonstrate on the pra
 
 ## After the workshop
 
-Work through the modules in order, from Module 0 (building your analysis file) to Module 3 (clustering and pathways). The [main repository page](README.md) describes each module.
+Work through the modules in order, from Module 0 (building the states) to Module 3 (clustering and pathways). The [main repository page](README.md) describes each module.
 
 Questions? Contact Brit Henderson ([brit.henderson@mdrc.org](mailto:brit.henderson@mdrc.org)) or Kasey Eickmeyer ([kasey.eickmeyer@mdrc.org](mailto:kasey.eickmeyer@mdrc.org)).
