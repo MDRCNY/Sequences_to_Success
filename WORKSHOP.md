@@ -59,7 +59,8 @@ Put a **green** sticky note on your laptop if it worked, or a **red** one if it 
 ## Step 3: Open the code (when the coding starts)
 
 1. In RStudio, select **File**, then **Open File**.
-2. Go to your `Sequences_to_Success-main` folder, open the `code` folder, and open the module we're working on. We'll go through three, in order:
+2. Go to your `Sequences_to_Success-main` folder, open the `code` folder, and open the module we're working on. We'll go through four, in order:
+   - Module 0, building the states: `00_building_your_analysis_file.Rmd`
    - Module 1, exploring the data: `01_data_prep_and_visualization.Rmd`
    - Module 2, building sequences: `02_sequence_analysis.Rmd`
    - Module 3, finding pathways: `03_cluster_analysis.Rmd`
