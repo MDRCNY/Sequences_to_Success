@@ -76,8 +76,7 @@ Checkpoint files are saved copies of the analysis at key points, so you can catc
 
 1. Copy the four `.rds` files from the USB drive into the `synthetic_data` folder inside your workshop folder, then pass the drive along.
 2. Run the module's `load-data` chunk first, so R knows where the data folder is.
-3. Run the line for the step you need:
-
+3. Paste the line for the step you need **into the module, not the Console**: click at the top of the code chunk for that step, paste the line, select it, and press **Ctrl+Enter** (Cmd+Enter on a Mac). The Console can't find the data folder, so the line won't work there.
 ```r
 seqdata  <- readRDS(file.path(data_dir, "seqdata.rds"))   # the sequence object
 dist_om  <- readRDS(file.path(data_dir, "dist_om.rds"))   # the distance matrix
